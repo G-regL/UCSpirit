@@ -1,0 +1,16 @@
+[project]
+name = "ucspirit"
+version = "0.1.0"
+description = "Ultimate Spirit Thingy"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "marimo[recommended]>=0.20.4",
+    "polars>=1.38.1",
+    "python-dotenv>=1.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
